@@ -148,7 +148,7 @@
     }
 
     .slider_b img {
-        margin: 0px 30px;
+        margin: 0px 10px;
 
         max-height: 300px;
         height: 90%;
@@ -175,23 +175,23 @@
     /* Rechts vom Mittigen Bild*/
 
     .slider_b input[value="one"]:checked~.slider_b_wrapper {
-        transform: perspective(300px) rotateY(0deg) translateX(75%);
+        transform: perspective(300px) rotateY(0deg) translateX(90%);
     }
 
     .slider_b input[value="two"]:checked~.slider_b_wrapper {
-        transform: perspective(300px) rotateY(0deg) translateX(22%);
+        transform: perspective(300px) rotateY(0deg) translateX(25%);
     }
 
     .slider_b input[value="three"]:checked~.slider_b_wrapper {
-        transform: perspective(300px) rotateY(0deg) translateX(-30%);
+        transform: perspective(300px) rotateY(0deg) translateX(-40%);
     }
 
     .slider_b input[value="four"]:checked~.slider_b_wrapper {
-        transform: perspective(300px) rotateY(0deg) translateX(-82%);
+        transform: perspective(300px) rotateY(0deg) translateX(-105%);
     }
 
     .slider_b input[value="five"]:checked~.slider_b_wrapper {
-        transform: perspective(300px) rotateY(0deg) translateX(-135%);
+        transform: perspective(300px) rotateY(0deg) translateX(-170%);
     }
 
 
