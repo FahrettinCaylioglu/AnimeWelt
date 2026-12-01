@@ -16,13 +16,12 @@
 
 .slider_b {
     width: 100%;
-    max-width: 1300px;
+    max-width: 1100px;
 
     display: flex;
     flex-wrap: wrap;   /* Inputs rutschen in eine zweite Zeile */
     justify-content: center;
     align-items: center;
-    gap: 16px 10px;
 
     padding-bottom: 24px;
 }
@@ -42,25 +41,21 @@
     display: flex;
     justify-content: center;
     align-items: center;
-
-    padding: 0px 50px;
 }
 
 .slider_b img {
-    width: clamp(140px, 20vw, 300px);
-    height: 90%;
-
     display: block;
     object-fit: cover;
     object-position: center;
 
+    margin: 0px -20px;
 }
 
 .slider_b_element {
     z-index: 1;
 
     width: clamp(140px, 20vw, 300px);
-    height: 80%;
+    height: 90%;
     flex-shrink: 1;
 
     border-radius: 16px;
@@ -165,7 +160,7 @@ li {
         max-height: 300px;
         height: 90%;
         max-width: 200px;
-        width: 50%;
+        width: 100%;
     }
 
     .slider_b input {
