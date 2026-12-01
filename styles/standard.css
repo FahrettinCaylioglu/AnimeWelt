@@ -283,8 +283,7 @@ PRO TIPS
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    padding: 0px 40px;
-    gap: 32px;
+    gap: 80px;
 }
 
 .bottom_section {
@@ -293,12 +292,11 @@ PRO TIPS
     align-items: center;
     flex-direction: column;
     position: relative;
-    gap: 64px;
+    gap: 88px;
     padding-top: 80px;
 }
 
 .tipp_box {
-    max-height: 200px;
     max-width: 1000px;
 
     display: flex;
@@ -500,7 +498,6 @@ input[type="checkbox"] {
 
     .tipp_box li {
         font-size: 1.2rem;
-        line-height: 140%;
     }
 }
 
@@ -527,9 +524,6 @@ input[type="checkbox"] {
 }
 
 @media screen and (max-width:725px) {
-    p {
-        font-size: 1rem;
-    }
 
     header {
         justify-content: center;
@@ -556,11 +550,6 @@ input[type="checkbox"] {
     .quick-article-info {
         flex-flow: row wrap;
         gap: 16px;
-    }
-
-    .tipp_box li {
-        font-size: 1rem;
-        line-height: 140%;
     }
 
     .arrow_button_box {
@@ -603,9 +592,17 @@ input[type="checkbox"] {
         padding-right: 15px;
     }
 
-    .tipp_box {
-        height: 235px;
+    .tipp_smallbox {
+        top: -55px;
+        left: 0px;
+        rotate: -12deg;
     }
+
+    .bottom_section {
+        gap: 40px;
+        padding-top: 40px;
+    }
+
 }
 
 @media screen and (max-width:524px) {
@@ -630,18 +627,8 @@ input[type="checkbox"] {
         margin-top: 70px;
     }
 
-    .tipp_smallbox {
-        top: -55px;
-        left: 0px;
-        rotate: -12deg;
-    }
-
     .tipp_box ol {
         padding-left: 10px;
-    }
-
-    .button_section {
-        padding-top: 32px
     }
 
     .footer {
@@ -654,9 +641,13 @@ input[type="checkbox"] {
 }
 
 @media screen and (max-width:449px) {
-    .tipp_box li {
 
-        line-height: 120%;
+    p {
+        font-size: 1rem;
+    }
+
+    .tipp_box li {
+        font-size: 1rem;
     }
 
     .footer-social-media img {
@@ -667,8 +658,8 @@ input[type="checkbox"] {
 
 @media screen and (max-width:380px) {
     .tipp_box li {
-        font-size: 0.9rem;
-        line-height: 110%;
+        font-size: 1rem;
+        line-height: 120%;
     }
 
     .tipp_box {
