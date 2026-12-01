@@ -291,7 +291,6 @@
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    padding-top: 120px;
     padding-bottom: 60px;
     gap: 20px;
 }
@@ -785,7 +784,6 @@ CONTACT FORM
     .animation-circle {
         top: 430px;
         left: 290px;
-
     }
 }
 
@@ -799,7 +797,7 @@ CONTACT FORM
     }
 
     .highlights-section {
-        padding: 80px 0px 40px 0px;
+        padding-bottom: 40px;
     }
 
     .headline-and-text-section {
@@ -932,6 +930,7 @@ CONTACT FORM
             width: 100%;
         }
     }
+
     @keyframes fly_in {
         0% {
             transform: translate(200px);
