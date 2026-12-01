@@ -466,7 +466,7 @@ input[type="checkbox"] {
     }
 
     .main-section {
-        padding: 0px max(120px, calc(50% - 720px));
+        padding: 120px max(120px, calc(50% - 720px));
     }
 
     .footer {
