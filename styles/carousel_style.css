@@ -159,6 +159,8 @@
     .slider_b input {
         display: block;
         pointer-events: auto;
+        margin-left: 5px;
+        transition: width 255ms ease-in;
     }
 
     .slider_b_element {

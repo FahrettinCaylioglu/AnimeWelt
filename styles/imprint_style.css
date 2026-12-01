@@ -5,7 +5,9 @@
     justify-content: center;
     font-family: 'Palanquin-500';
     gap: 15px;
-    height: 75vh;
+    box-sizing: border-box;
+    height: calc(100vh - 278px);
+    overflow: hidden;
 }
 
 .main-section-imprint h1 {
@@ -28,4 +30,10 @@
 
 .contact-data-section a {
     color: #000;
+}
+
+@media screen and (max-width:450px) {
+    .owner-section div {
+        padding-left: 30px;
+    }
 }
