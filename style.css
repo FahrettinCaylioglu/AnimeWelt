@@ -855,7 +855,7 @@ CONTACT FORM
         max-width: 526px;
 
         animation: fly_in 2.25s linear forwards;
-        animation-delay: 3.5s;
+        animation-delay: 3s;
     }
 
     .yellow_start {
@@ -886,7 +886,7 @@ CONTACT FORM
         top: 20%;
         left: 0%;
 
-        animation: appear 2s ease-in-out forwards, disappear 3s ease-in-out 2.5s forwards;
+        animation: appear 2s ease-in-out forwards, disappear 2s ease-in-out 2.5s forwards;
     }
 
     .headline-section h1 {
